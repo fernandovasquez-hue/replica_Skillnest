@@ -1,0 +1,84 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.nav_pricipal {
+    display: flex;
+    align-items: center;
+    gap: 20%;
+}
+
+.logo {
+    display: flex;
+    margin: 2%;
+    flex: 2;
+}
+
+.logo img {
+    max-width: 50%;
+    max-height: 70%;
+}
+
+.caja_botones {
+    display: flex;
+    align-items: center;
+    flex: 2;
+}
+
+.boton {
+    text-decoration: none;
+    color: #2356e0;
+    font-weight: 600;
+    transition: transform 0.3s ease;
+    padding: 3%;
+}
+
+.especial {
+    border-bottom: 3px solid #31ce31;
+}
+
+.boton:hover {
+    border-bottom: 3px solid #31CF31;
+}
+
+.botones_quietos {
+    display: flex;
+    position: fixed;
+    right: 2%;
+    align-items: center;
+    gap: 10%;
+}
+
+.button_tono {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-color: #505050;
+    padding: 9px;
+}
+
+.button_salir {
+    border-radius: 40px;
+    width: 100px;
+    height: 40px;
+    background-color: #0077ff;
+    padding: 7% 19%;
+    color: white;
+    font-weight: 500;
+}
+.perfil{
+    display: flex;
+    justify-content: space-between;
+}
+.informacion_perfil{
+    display: flex;
+    align-items: center;
+    gap: 10%;
+}
+.informacion_perfil img{
+    width: 20%;
+    border-radius: 50%;
+}
